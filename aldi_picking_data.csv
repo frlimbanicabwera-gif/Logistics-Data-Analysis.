@@ -1,0 +1,1001 @@
+OrderID,PickerName,Timestamp,Zone,Quantity,ErrorFlag
+100,Sarah,01/03/2026 05:45,Aisle 1,47,0
+101,John,01/03/2026 00:47,Produce,26,0
+102,Elena,01/03/2026 00:48,Produce,12,1
+103,Sarah,01/03/2026 01:59,Aisle 2,15,0
+104,Sarah,01/03/2026 05:31,Chiller,34,0
+105,Fransisqo,01/03/2026 08:03,Aisle 1,29,0
+106,Sarah,01/03/2026 06:21,Produce,33,0
+107,Sarah,01/03/2026 07:54,Produce,36,0
+108,Elena,01/03/2026 03:34,Chiller,4,0
+109,Limbani,01/03/2026 04:56,Aisle 1,33,0
+110,John,01/03/2026 01:41,Aisle 1,19,0
+111,John,01/03/2026 06:46,Produce,24,0
+112,John,01/03/2026 01:11,Produce,29,0
+113,Sarah,01/03/2026 02:23,Produce,47,0
+114,Fransisqo,01/03/2026 06:49,Produce,27,0
+115,Fransisqo,01/03/2026 01:50,Produce,30,0
+116,Sarah,01/03/2026 04:21,Produce,9,0
+117,Elena,01/03/2026 03:34,Produce,27,0
+118,Sarah,01/03/2026 00:09,Produce,16,0
+119,John,01/03/2026 07:26,Chiller,41,0
+120,Elena,01/03/2026 06:35,Aisle 2,32,1
+121,Sarah,01/03/2026 00:46,Aisle 1,21,0
+122,Elena,01/03/2026 07:53,Aisle 1,49,0
+123,Fransisqo,01/03/2026 04:36,Chiller,13,0
+124,Limbani,01/03/2026 05:32,Aisle 1,36,0
+125,Elena,01/03/2026 04:04,Produce,9,0
+126,Limbani,01/03/2026 00:25,Produce,9,0
+127,Limbani,01/03/2026 00:33,Aisle 2,14,0
+128,Elena,01/03/2026 07:11,Chiller,13,0
+129,Sarah,01/03/2026 04:17,Aisle 1,29,0
+130,John,01/03/2026 03:59,Aisle 2,21,1
+131,Sarah,01/03/2026 03:06,Chiller,15,0
+132,John,01/03/2026 03:15,Aisle 1,2,0
+133,Sarah,01/03/2026 02:04,Aisle 2,47,0
+134,Fransisqo,01/03/2026 02:24,Produce,41,0
+135,Limbani,01/03/2026 04:07,Produce,24,0
+136,John,01/03/2026 05:33,Chiller,28,0
+137,Limbani,01/03/2026 05:16,Aisle 1,48,0
+138,Limbani,01/03/2026 01:38,Aisle 1,40,0
+139,Fransisqo,01/03/2026 01:48,Aisle 2,18,0
+140,Elena,01/03/2026 04:48,Produce,48,0
+141,Sarah,01/03/2026 08:07,Aisle 1,15,0
+142,Elena,01/03/2026 05:23,Produce,29,0
+143,Elena,01/03/2026 07:31,Aisle 2,47,0
+144,John,01/03/2026 00:58,Chiller,15,0
+145,Limbani,01/03/2026 00:06,Produce,49,0
+146,Elena,01/03/2026 07:34,Aisle 2,13,0
+147,Elena,01/03/2026 00:45,Aisle 2,3,0
+148,Elena,01/03/2026 06:07,Chiller,2,0
+149,Sarah,01/03/2026 01:05,Aisle 2,23,0
+150,Limbani,01/03/2026 07:49,Aisle 1,32,0
+151,Elena,01/03/2026 06:03,Produce,48,0
+152,Sarah,01/03/2026 04:28,Produce,20,0
+153,Sarah,01/03/2026 07:48,Aisle 2,37,0
+154,Sarah,01/03/2026 04:59,Aisle 1,46,0
+155,Limbani,01/03/2026 01:41,Chiller,4,0
+156,Limbani,01/03/2026 02:50,Aisle 1,27,0
+157,Elena,01/03/2026 00:42,Produce,22,0
+158,Elena,01/03/2026 04:46,Produce,37,0
+159,Sarah,01/03/2026 05:08,Aisle 2,16,0
+160,Elena,01/03/2026 02:35,Produce,21,0
+161,Limbani,01/03/2026 00:58,Aisle 1,30,0
+162,John,01/03/2026 01:35,Aisle 2,4,0
+163,John,01/03/2026 00:22,Produce,50,0
+164,Fransisqo,01/03/2026 01:10,Produce,32,0
+165,Fransisqo,01/03/2026 02:48,Produce,27,0
+166,Fransisqo,01/03/2026 05:08,Aisle 2,9,0
+167,Elena,01/03/2026 05:19,Aisle 1,23,0
+168,John,01/03/2026 06:30,Aisle 1,28,0
+169,Fransisqo,01/03/2026 00:43,Chiller,13,0
+170,Elena,01/03/2026 06:46,Chiller,11,0
+171,Elena,01/03/2026 06:48,Aisle 1,33,0
+172,Elena,01/03/2026 02:47,Aisle 1,26,0
+173,Fransisqo,01/03/2026 06:46,Chiller,35,0
+174,Fransisqo,01/03/2026 04:59,Chiller,19,0
+175,Elena,01/03/2026 01:49,Chiller,47,0
+176,Limbani,01/03/2026 01:00,Aisle 1,24,0
+177,Elena,01/03/2026 05:06,Chiller,19,0
+178,Fransisqo,01/03/2026 07:03,Chiller,15,0
+179,John,01/03/2026 02:01,Chiller,3,0
+180,Fransisqo,01/03/2026 03:30,Produce,43,0
+181,Fransisqo,01/03/2026 05:38,Aisle 1,9,0
+182,Fransisqo,01/03/2026 06:00,Produce,16,0
+183,Elena,01/03/2026 06:51,Aisle 1,16,0
+184,Fransisqo,01/03/2026 02:19,Chiller,47,0
+185,Fransisqo,01/03/2026 00:27,Aisle 1,21,0
+186,Limbani,01/03/2026 08:03,Aisle 1,34,0
+187,Sarah,01/03/2026 07:27,Produce,34,0
+188,Sarah,01/03/2026 02:13,Aisle 1,5,0
+189,John,01/03/2026 05:08,Produce,44,0
+190,Elena,01/03/2026 05:11,Chiller,26,0
+191,Limbani,01/03/2026 04:00,Aisle 2,43,0
+192,Fransisqo,01/03/2026 07:29,Aisle 2,11,0
+193,John,01/03/2026 05:26,Produce,9,0
+194,Limbani,01/03/2026 07:57,Chiller,37,0
+195,Elena,01/03/2026 03:19,Chiller,37,0
+196,Elena,01/03/2026 02:29,Chiller,11,0
+197,Limbani,01/03/2026 00:10,Aisle 1,17,0
+198,Sarah,01/03/2026 00:19,Aisle 1,24,0
+199,Sarah,01/03/2026 08:05,Aisle 2,35,0
+200,Limbani,01/03/2026 06:57,Aisle 2,40,0
+201,Limbani,01/03/2026 00:27,Produce,30,0
+202,Fransisqo,01/03/2026 00:37,Aisle 2,4,0
+203,John,01/03/2026 04:00,Aisle 2,26,0
+204,Elena,01/03/2026 04:31,Aisle 2,34,0
+205,Elena,01/03/2026 07:18,Aisle 2,34,0
+206,John,01/03/2026 07:09,Produce,22,0
+207,Limbani,01/03/2026 05:15,Aisle 2,19,0
+208,Elena,01/03/2026 05:58,Aisle 1,17,0
+209,John,01/03/2026 00:20,Aisle 1,40,0
+210,Fransisqo,01/03/2026 05:14,Chiller,8,0
+211,Elena,01/03/2026 01:58,Produce,31,0
+212,Fransisqo,01/03/2026 03:09,Aisle 1,35,0
+213,Sarah,01/03/2026 03:07,Chiller,7,0
+214,John,01/03/2026 05:09,Chiller,15,0
+215,Sarah,01/03/2026 04:15,Chiller,42,0
+216,John,01/03/2026 03:11,Chiller,26,0
+217,Limbani,01/03/2026 07:30,Chiller,34,0
+218,John,01/03/2026 04:10,Aisle 2,12,1
+219,Elena,01/03/2026 05:49,Aisle 2,17,0
+220,John,01/03/2026 04:16,Produce,1,0
+221,Fransisqo,01/03/2026 02:06,Aisle 1,21,0
+222,Fransisqo,01/03/2026 03:36,Produce,33,0
+223,Sarah,01/03/2026 03:05,Chiller,44,0
+224,John,01/03/2026 06:39,Aisle 2,4,0
+225,Limbani,01/03/2026 04:20,Aisle 2,16,0
+226,Elena,01/03/2026 00:04,Chiller,39,0
+227,Sarah,01/03/2026 05:37,Aisle 2,40,0
+228,John,01/03/2026 01:14,Aisle 1,26,0
+229,Elena,01/03/2026 05:49,Aisle 1,5,0
+230,Sarah,01/03/2026 02:24,Produce,5,0
+231,Limbani,01/03/2026 02:14,Chiller,50,0
+232,Limbani,01/03/2026 02:26,Produce,17,0
+233,Elena,01/03/2026 06:15,Chiller,3,0
+234,John,01/03/2026 00:09,Chiller,39,0
+235,Limbani,01/03/2026 01:01,Aisle 1,10,0
+236,Fransisqo,01/03/2026 02:46,Chiller,48,0
+237,Sarah,01/03/2026 06:14,Produce,36,0
+238,Fransisqo,01/03/2026 04:37,Aisle 1,28,0
+239,Limbani,01/03/2026 03:43,Chiller,40,0
+240,Sarah,01/03/2026 05:49,Aisle 2,17,0
+241,Limbani,01/03/2026 07:16,Produce,28,0
+242,Limbani,01/03/2026 05:12,Chiller,46,0
+243,Sarah,01/03/2026 00:12,Aisle 2,7,0
+244,Sarah,01/03/2026 06:30,Produce,22,0
+245,Fransisqo,01/03/2026 01:01,Produce,47,0
+246,Sarah,01/03/2026 08:08,Aisle 1,35,0
+247,Elena,01/03/2026 01:16,Aisle 1,41,0
+248,Fransisqo,01/03/2026 00:36,Chiller,30,0
+249,Elena,01/03/2026 04:39,Aisle 1,9,0
+250,Fransisqo,01/03/2026 01:59,Aisle 2,28,0
+251,Fransisqo,01/03/2026 05:24,Aisle 2,47,0
+252,Elena,01/03/2026 07:06,Aisle 2,1,0
+253,Limbani,01/03/2026 02:45,Aisle 1,11,0
+254,Elena,01/03/2026 00:15,Chiller,47,0
+255,Elena,01/03/2026 06:30,Aisle 2,24,0
+256,Sarah,01/03/2026 07:01,Aisle 2,38,0
+257,Sarah,01/03/2026 05:31,Produce,26,0
+258,Fransisqo,01/03/2026 00:07,Aisle 2,37,0
+259,Elena,01/03/2026 00:44,Aisle 1,19,0
+260,Limbani,01/03/2026 00:54,Aisle 2,1,0
+261,Fransisqo,01/03/2026 04:54,Aisle 1,48,1
+262,Fransisqo,01/03/2026 04:53,Chiller,50,0
+263,Fransisqo,01/03/2026 01:56,Chiller,32,0
+264,Limbani,01/03/2026 07:51,Aisle 2,46,0
+265,Limbani,01/03/2026 08:14,Aisle 1,9,0
+266,Fransisqo,01/03/2026 06:00,Aisle 2,39,0
+267,Sarah,01/03/2026 03:32,Aisle 2,39,0
+268,Fransisqo,01/03/2026 01:39,Chiller,46,0
+269,John,01/03/2026 06:48,Aisle 1,26,0
+270,John,01/03/2026 07:37,Produce,26,0
+271,Elena,01/03/2026 05:47,Aisle 2,12,0
+272,Sarah,01/03/2026 03:35,Aisle 2,50,0
+273,Elena,01/03/2026 02:45,Aisle 2,2,0
+274,Sarah,01/03/2026 04:50,Chiller,41,0
+275,Elena,01/03/2026 05:10,Aisle 1,14,0
+276,John,01/03/2026 05:26,Chiller,50,0
+277,Limbani,01/03/2026 01:54,Aisle 1,35,0
+278,John,01/03/2026 07:49,Produce,6,0
+279,Elena,01/03/2026 05:10,Chiller,46,0
+280,John,01/03/2026 05:20,Produce,31,0
+281,Elena,01/03/2026 04:32,Aisle 1,41,0
+282,John,01/03/2026 07:46,Aisle 1,20,0
+283,John,01/03/2026 07:44,Aisle 1,16,0
+284,Fransisqo,01/03/2026 07:48,Produce,6,0
+285,Elena,01/03/2026 06:45,Aisle 1,29,0
+286,Limbani,01/03/2026 02:43,Aisle 1,17,0
+287,Limbani,01/03/2026 00:01,Aisle 2,24,0
+288,Sarah,01/03/2026 03:07,Aisle 2,20,0
+289,Sarah,01/03/2026 07:13,Aisle 2,16,0
+290,John,01/03/2026 04:25,Aisle 1,48,0
+291,Elena,01/03/2026 05:04,Aisle 2,49,0
+292,John,01/03/2026 07:19,Aisle 2,5,0
+293,John,01/03/2026 05:13,Produce,4,0
+294,Elena,01/03/2026 06:08,Produce,40,0
+295,Fransisqo,01/03/2026 03:14,Chiller,9,0
+296,Elena,01/03/2026 02:59,Chiller,32,0
+297,Fransisqo,01/03/2026 02:06,Chiller,2,0
+298,Fransisqo,01/03/2026 03:29,Produce,2,0
+299,John,01/03/2026 01:55,Chiller,11,0
+300,Sarah,01/03/2026 00:10,Chiller,49,0
+301,John,01/03/2026 04:30,Produce,22,0
+302,John,01/03/2026 06:06,Aisle 2,11,0
+303,Sarah,01/03/2026 03:19,Aisle 2,3,0
+304,Fransisqo,01/03/2026 07:47,Chiller,18,0
+305,Fransisqo,01/03/2026 02:11,Aisle 1,47,1
+306,John,01/03/2026 07:44,Aisle 1,34,0
+307,Elena,01/03/2026 02:30,Chiller,11,0
+308,Limbani,01/03/2026 03:36,Aisle 1,26,0
+309,Sarah,01/03/2026 08:01,Aisle 2,27,0
+310,Fransisqo,01/03/2026 08:02,Aisle 1,10,0
+311,Limbani,01/03/2026 03:23,Aisle 2,11,0
+312,John,01/03/2026 05:18,Chiller,32,0
+313,John,01/03/2026 04:02,Aisle 1,12,0
+314,Elena,01/03/2026 03:10,Produce,47,0
+315,John,01/03/2026 07:26,Chiller,26,0
+316,Sarah,01/03/2026 01:09,Produce,9,0
+317,Sarah,01/03/2026 06:10,Chiller,30,0
+318,Elena,01/03/2026 05:03,Aisle 1,5,0
+319,John,01/03/2026 00:27,Aisle 2,33,0
+320,Fransisqo,01/03/2026 05:25,Aisle 2,8,0
+321,Fransisqo,01/03/2026 06:20,Aisle 1,25,0
+322,John,01/03/2026 03:33,Chiller,47,0
+323,Limbani,01/03/2026 03:57,Produce,29,0
+324,Limbani,01/03/2026 02:53,Chiller,16,0
+325,Elena,01/03/2026 05:47,Produce,35,0
+326,Elena,01/03/2026 04:58,Chiller,24,0
+327,John,01/03/2026 02:22,Aisle 1,35,0
+328,John,01/03/2026 07:19,Aisle 2,27,0
+329,Limbani,01/03/2026 03:42,Produce,13,0
+330,John,01/03/2026 07:39,Produce,28,0
+331,Sarah,01/03/2026 08:07,Chiller,48,0
+332,Fransisqo,01/03/2026 07:00,Produce,10,0
+333,Elena,01/03/2026 03:09,Aisle 2,21,0
+334,John,01/03/2026 05:47,Chiller,21,0
+335,Limbani,01/03/2026 03:57,Produce,43,0
+336,John,01/03/2026 03:04,Chiller,23,0
+337,Sarah,01/03/2026 00:20,Aisle 2,5,0
+338,Sarah,01/03/2026 01:55,Aisle 1,42,0
+339,Sarah,01/03/2026 04:11,Aisle 2,32,0
+340,Elena,01/03/2026 02:18,Chiller,15,0
+341,Elena,01/03/2026 04:02,Produce,41,0
+342,Fransisqo,01/03/2026 07:37,Produce,15,0
+343,Fransisqo,01/03/2026 05:42,Aisle 2,14,0
+344,John,01/03/2026 00:25,Produce,8,1
+345,Limbani,01/03/2026 03:00,Produce,42,0
+346,Limbani,01/03/2026 03:48,Produce,13,0
+347,Limbani,01/03/2026 07:40,Produce,41,1
+348,John,01/03/2026 06:58,Aisle 1,9,0
+349,Fransisqo,01/03/2026 05:08,Chiller,9,0
+350,Elena,01/03/2026 03:31,Aisle 2,1,0
+351,Limbani,01/03/2026 06:38,Aisle 1,41,0
+352,Fransisqo,01/03/2026 00:30,Aisle 2,16,0
+353,Sarah,01/03/2026 03:46,Aisle 1,17,0
+354,Limbani,01/03/2026 05:10,Aisle 1,2,0
+355,John,01/03/2026 04:15,Chiller,32,0
+356,Fransisqo,01/03/2026 03:38,Aisle 2,39,0
+357,Limbani,01/03/2026 00:47,Aisle 2,38,0
+358,Elena,01/03/2026 03:52,Aisle 1,40,0
+359,Sarah,01/03/2026 00:16,Chiller,42,0
+360,Elena,01/03/2026 02:18,Aisle 1,2,0
+361,Elena,01/03/2026 04:59,Aisle 1,35,0
+362,Limbani,01/03/2026 03:49,Produce,18,0
+363,Elena,01/03/2026 08:00,Aisle 1,40,0
+364,Fransisqo,01/03/2026 04:37,Chiller,13,0
+365,Limbani,01/03/2026 02:01,Chiller,6,0
+366,Limbani,01/03/2026 05:08,Produce,3,0
+367,Sarah,01/03/2026 03:45,Chiller,27,0
+368,John,01/03/2026 05:23,Chiller,13,0
+369,Fransisqo,01/03/2026 07:23,Aisle 2,6,0
+370,Fransisqo,01/03/2026 00:50,Aisle 1,49,0
+371,Fransisqo,01/03/2026 00:39,Aisle 1,18,0
+372,Limbani,01/03/2026 06:46,Produce,11,0
+373,Limbani,01/03/2026 03:43,Aisle 2,27,0
+374,Elena,01/03/2026 05:25,Produce,43,0
+375,Fransisqo,01/03/2026 03:19,Produce,8,0
+376,Limbani,01/03/2026 01:42,Produce,24,0
+377,John,01/03/2026 00:24,Produce,3,0
+378,John,01/03/2026 04:16,Chiller,15,0
+379,Fransisqo,01/03/2026 06:04,Chiller,8,0
+380,Limbani,01/03/2026 03:44,Aisle 2,45,0
+381,Sarah,01/03/2026 02:08,Produce,21,0
+382,Sarah,01/03/2026 03:17,Aisle 1,39,0
+383,Sarah,01/03/2026 02:19,Aisle 1,31,0
+384,Sarah,01/03/2026 03:23,Aisle 1,49,0
+385,Elena,01/03/2026 03:44,Aisle 1,19,0
+386,Fransisqo,01/03/2026 02:15,Aisle 1,34,0
+387,Limbani,01/03/2026 07:42,Aisle 1,2,0
+388,Sarah,01/03/2026 01:12,Chiller,19,1
+389,Limbani,01/03/2026 02:34,Produce,10,0
+390,Limbani,01/03/2026 01:06,Produce,13,0
+391,John,01/03/2026 00:48,Aisle 1,3,0
+392,Elena,01/03/2026 03:54,Aisle 1,19,0
+393,Fransisqo,01/03/2026 07:12,Chiller,9,0
+394,Sarah,01/03/2026 03:22,Produce,12,0
+395,John,01/03/2026 05:10,Aisle 1,20,0
+396,Sarah,01/03/2026 04:08,Aisle 2,49,0
+397,Limbani,01/03/2026 05:49,Aisle 2,8,0
+398,John,01/03/2026 07:58,Aisle 2,48,0
+399,Sarah,01/03/2026 02:17,Produce,30,0
+400,Limbani,01/03/2026 00:32,Aisle 1,34,0
+401,Limbani,01/03/2026 01:33,Produce,29,0
+402,Elena,01/03/2026 02:49,Produce,40,0
+403,Sarah,01/03/2026 00:10,Aisle 2,46,0
+404,Fransisqo,01/03/2026 03:59,Chiller,43,0
+405,Fransisqo,01/03/2026 01:29,Chiller,20,0
+406,Elena,01/03/2026 06:32,Chiller,13,0
+407,Elena,01/03/2026 04:40,Chiller,24,0
+408,Sarah,01/03/2026 07:05,Aisle 1,26,0
+409,Fransisqo,01/03/2026 05:01,Aisle 2,23,0
+410,Fransisqo,01/03/2026 00:51,Chiller,41,0
+411,Sarah,01/03/2026 00:11,Produce,12,0
+412,Limbani,01/03/2026 02:28,Aisle 1,11,0
+413,John,01/03/2026 07:06,Produce,46,0
+414,Sarah,01/03/2026 06:03,Aisle 2,45,0
+415,John,01/03/2026 06:42,Chiller,16,0
+416,Elena,01/03/2026 04:17,Produce,19,0
+417,Elena,01/03/2026 05:29,Produce,25,0
+418,Limbani,01/03/2026 04:46,Aisle 2,41,0
+419,John,01/03/2026 02:16,Produce,1,0
+420,Sarah,01/03/2026 03:24,Aisle 2,6,0
+421,Elena,01/03/2026 02:34,Produce,11,0
+422,Fransisqo,01/03/2026 01:34,Aisle 1,50,0
+423,Limbani,01/03/2026 02:53,Produce,28,0
+424,Fransisqo,01/03/2026 03:15,Aisle 2,25,0
+425,Limbani,01/03/2026 01:18,Aisle 1,17,0
+426,John,01/03/2026 03:44,Produce,34,0
+427,Fransisqo,01/03/2026 05:58,Aisle 2,50,0
+428,Fransisqo,01/03/2026 01:32,Aisle 1,49,0
+429,Limbani,01/03/2026 07:40,Produce,2,0
+430,John,01/03/2026 03:50,Produce,35,0
+431,Fransisqo,01/03/2026 00:17,Produce,4,0
+432,Limbani,01/03/2026 07:42,Aisle 2,9,0
+433,Fransisqo,01/03/2026 07:45,Aisle 1,25,0
+434,Elena,01/03/2026 01:34,Aisle 2,21,0
+435,Elena,01/03/2026 02:44,Aisle 1,34,0
+436,Limbani,01/03/2026 05:42,Aisle 1,13,0
+437,John,01/03/2026 03:26,Aisle 1,21,0
+438,Limbani,01/03/2026 08:15,Chiller,33,0
+439,Elena,01/03/2026 05:38,Produce,36,1
+440,Limbani,01/03/2026 04:17,Aisle 1,14,0
+441,John,01/03/2026 03:00,Aisle 2,20,0
+442,Sarah,01/03/2026 07:45,Produce,12,0
+443,Fransisqo,01/03/2026 08:08,Aisle 2,34,0
+444,Elena,01/03/2026 05:04,Chiller,23,0
+445,Limbani,01/03/2026 05:32,Produce,46,0
+446,Limbani,01/03/2026 01:37,Aisle 1,17,0
+447,Limbani,01/03/2026 07:26,Produce,23,0
+448,Limbani,01/03/2026 03:56,Aisle 1,4,0
+449,Sarah,01/03/2026 02:01,Produce,42,0
+450,Elena,01/03/2026 00:15,Chiller,2,0
+451,Fransisqo,01/03/2026 00:51,Produce,11,0
+452,John,01/03/2026 04:26,Chiller,14,0
+453,John,01/03/2026 03:28,Aisle 1,41,0
+454,John,01/03/2026 03:48,Aisle 1,43,0
+455,Sarah,01/03/2026 01:28,Chiller,37,0
+456,John,01/03/2026 05:29,Aisle 1,20,0
+457,Elena,01/03/2026 01:52,Chiller,43,0
+458,John,01/03/2026 03:29,Aisle 1,24,0
+459,Sarah,01/03/2026 02:11,Chiller,27,0
+460,Elena,01/03/2026 03:54,Aisle 2,50,0
+461,Limbani,01/03/2026 08:05,Aisle 1,22,0
+462,Fransisqo,01/03/2026 05:56,Aisle 1,38,0
+463,Sarah,01/03/2026 02:00,Produce,11,0
+464,Limbani,01/03/2026 02:40,Chiller,23,0
+465,Fransisqo,01/03/2026 00:04,Aisle 1,7,0
+466,Fransisqo,01/03/2026 08:04,Aisle 1,42,0
+467,Limbani,01/03/2026 00:03,Produce,19,0
+468,Sarah,01/03/2026 02:38,Chiller,30,0
+469,John,01/03/2026 07:54,Produce,47,0
+470,John,01/03/2026 05:20,Aisle 1,5,1
+471,John,01/03/2026 04:06,Aisle 1,22,0
+472,Sarah,01/03/2026 02:48,Chiller,3,0
+473,Fransisqo,01/03/2026 06:46,Chiller,2,0
+474,John,01/03/2026 00:01,Chiller,11,0
+475,John,01/03/2026 02:07,Aisle 1,45,0
+476,Elena,01/03/2026 00:05,Aisle 1,17,0
+477,Limbani,01/03/2026 03:28,Chiller,47,0
+478,Sarah,01/03/2026 07:19,Aisle 1,5,0
+479,Sarah,01/03/2026 00:28,Aisle 1,38,0
+480,John,01/03/2026 04:50,Produce,27,0
+481,John,01/03/2026 02:30,Chiller,15,0
+482,Limbani,01/03/2026 04:34,Aisle 1,20,0
+483,John,01/03/2026 04:28,Chiller,14,0
+484,John,01/03/2026 07:43,Aisle 1,1,0
+485,Fransisqo,01/03/2026 05:34,Aisle 1,17,0
+486,John,01/03/2026 05:11,Aisle 2,35,0
+487,Elena,01/03/2026 02:04,Aisle 2,25,0
+488,Elena,01/03/2026 00:15,Chiller,9,0
+489,Sarah,01/03/2026 00:29,Aisle 2,19,0
+490,Limbani,01/03/2026 05:20,Aisle 2,28,0
+491,Fransisqo,01/03/2026 00:41,Aisle 2,29,0
+492,Limbani,01/03/2026 01:29,Aisle 2,6,0
+493,Fransisqo,01/03/2026 03:53,Chiller,47,0
+494,Fransisqo,01/03/2026 05:11,Aisle 1,40,0
+495,John,01/03/2026 03:53,Chiller,3,0
+496,Sarah,01/03/2026 04:14,Aisle 1,12,0
+497,Elena,01/03/2026 03:24,Aisle 1,24,0
+498,Fransisqo,01/03/2026 05:23,Chiller,27,0
+499,John,01/03/2026 02:29,Aisle 1,7,0
+500,Elena,01/03/2026 01:51,Aisle 2,2,0
+501,Sarah,01/03/2026 02:09,Produce,30,0
+502,Sarah,01/03/2026 06:41,Produce,26,0
+503,Elena,01/03/2026 07:03,Aisle 1,44,0
+504,Sarah,01/03/2026 01:50,Aisle 2,42,0
+505,Elena,01/03/2026 07:04,Aisle 1,25,0
+506,Sarah,01/03/2026 04:37,Aisle 1,46,0
+507,Sarah,01/03/2026 04:49,Aisle 1,26,0
+508,Sarah,01/03/2026 00:09,Aisle 1,26,0
+509,Fransisqo,01/03/2026 05:39,Aisle 1,10,0
+510,Elena,01/03/2026 05:17,Aisle 2,42,0
+511,Sarah,01/03/2026 00:20,Produce,33,1
+512,Sarah,01/03/2026 02:39,Aisle 2,11,0
+513,Sarah,01/03/2026 05:39,Chiller,38,0
+514,John,01/03/2026 03:24,Aisle 2,35,0
+515,Fransisqo,01/03/2026 04:27,Chiller,48,0
+516,John,01/03/2026 03:41,Aisle 2,18,0
+517,Sarah,01/03/2026 08:04,Aisle 2,24,0
+518,Sarah,01/03/2026 07:07,Aisle 2,20,0
+519,Sarah,01/03/2026 05:58,Aisle 1,42,0
+520,Limbani,01/03/2026 06:11,Produce,16,0
+521,Elena,01/03/2026 06:01,Aisle 2,14,0
+522,Elena,01/03/2026 05:19,Chiller,24,0
+523,Sarah,01/03/2026 00:40,Produce,16,0
+524,Limbani,01/03/2026 01:35,Aisle 1,48,0
+525,Elena,01/03/2026 04:17,Aisle 1,37,0
+526,John,01/03/2026 07:30,Aisle 1,13,1
+527,Fransisqo,01/03/2026 05:37,Chiller,32,0
+528,John,01/03/2026 00:40,Produce,14,0
+529,Elena,01/03/2026 00:36,Chiller,41,0
+530,Fransisqo,01/03/2026 04:33,Produce,36,0
+531,Fransisqo,01/03/2026 03:23,Aisle 1,2,0
+532,Elena,01/03/2026 06:00,Aisle 2,36,0
+533,John,01/03/2026 06:39,Produce,24,0
+534,Sarah,01/03/2026 07:27,Produce,33,0
+535,Limbani,01/03/2026 07:39,Produce,26,0
+536,Elena,01/03/2026 07:31,Aisle 1,26,0
+537,Fransisqo,01/03/2026 05:57,Aisle 2,21,0
+538,Limbani,01/03/2026 07:27,Produce,12,0
+539,Fransisqo,01/03/2026 07:42,Chiller,17,1
+540,John,01/03/2026 00:35,Aisle 2,18,0
+541,Sarah,01/03/2026 03:18,Chiller,29,0
+542,Limbani,01/03/2026 03:55,Chiller,50,0
+543,John,01/03/2026 00:23,Chiller,20,0
+544,John,01/03/2026 08:04,Chiller,4,0
+545,Elena,01/03/2026 05:35,Produce,19,0
+546,Elena,01/03/2026 04:05,Aisle 2,39,0
+547,Sarah,01/03/2026 07:35,Produce,17,0
+548,Sarah,01/03/2026 02:59,Chiller,41,0
+549,Sarah,01/03/2026 02:06,Aisle 2,19,0
+550,Limbani,01/03/2026 06:44,Aisle 2,26,0
+551,Fransisqo,01/03/2026 00:11,Produce,11,0
+552,Elena,01/03/2026 01:21,Produce,7,0
+553,John,01/03/2026 07:29,Aisle 1,4,0
+554,Elena,01/03/2026 00:39,Produce,10,0
+555,John,01/03/2026 02:04,Aisle 1,12,0
+556,Limbani,01/03/2026 01:14,Produce,45,0
+557,John,01/03/2026 07:46,Produce,44,0
+558,Sarah,01/03/2026 01:09,Chiller,45,0
+559,Limbani,01/03/2026 00:30,Produce,16,0
+560,Elena,01/03/2026 03:37,Produce,2,0
+561,Elena,01/03/2026 05:47,Aisle 2,34,0
+562,Limbani,01/03/2026 06:19,Aisle 1,25,0
+563,Sarah,01/03/2026 06:44,Produce,20,0
+564,John,01/03/2026 02:10,Aisle 1,7,0
+565,John,01/03/2026 04:20,Aisle 2,47,0
+566,John,01/03/2026 07:01,Produce,13,0
+567,John,01/03/2026 06:51,Produce,50,0
+568,Sarah,01/03/2026 05:30,Aisle 1,32,0
+569,John,01/03/2026 03:57,Aisle 2,35,0
+570,Limbani,01/03/2026 05:27,Chiller,7,0
+571,Elena,01/03/2026 04:14,Chiller,16,0
+572,Fransisqo,01/03/2026 04:40,Aisle 2,26,0
+573,Limbani,01/03/2026 00:57,Aisle 2,32,0
+574,Sarah,01/03/2026 07:04,Aisle 1,49,0
+575,John,01/03/2026 04:25,Aisle 1,32,0
+576,Elena,01/03/2026 05:06,Aisle 2,30,0
+577,Fransisqo,01/03/2026 07:04,Aisle 2,40,0
+578,John,01/03/2026 02:57,Produce,38,0
+579,Fransisqo,01/03/2026 07:05,Chiller,12,0
+580,Fransisqo,01/03/2026 02:28,Produce,42,0
+581,John,01/03/2026 04:22,Chiller,50,0
+582,Fransisqo,01/03/2026 06:08,Aisle 2,28,0
+583,Elena,01/03/2026 02:38,Chiller,22,0
+584,Sarah,01/03/2026 04:59,Produce,42,0
+585,John,01/03/2026 05:49,Produce,20,0
+586,Limbani,01/03/2026 00:51,Chiller,17,0
+587,Elena,01/03/2026 02:05,Aisle 2,39,0
+588,Elena,01/03/2026 03:45,Aisle 1,44,0
+589,John,01/03/2026 05:20,Produce,41,0
+590,Sarah,01/03/2026 03:34,Aisle 1,1,0
+591,Limbani,01/03/2026 02:48,Aisle 1,7,0
+592,John,01/03/2026 00:39,Aisle 2,7,0
+593,Limbani,01/03/2026 03:00,Aisle 2,15,0
+594,Limbani,01/03/2026 05:35,Aisle 2,47,0
+595,Fransisqo,01/03/2026 08:00,Aisle 1,43,0
+596,Fransisqo,01/03/2026 06:32,Aisle 2,27,0
+597,Elena,01/03/2026 00:27,Aisle 1,34,0
+598,Fransisqo,01/03/2026 02:28,Aisle 1,9,0
+599,Elena,01/03/2026 04:45,Produce,40,0
+600,John,01/03/2026 02:01,Aisle 2,39,0
+601,Elena,01/03/2026 08:12,Chiller,3,0
+602,Limbani,01/03/2026 02:58,Produce,3,0
+603,John,01/03/2026 01:23,Aisle 2,8,0
+604,Elena,01/03/2026 00:24,Aisle 1,6,0
+605,Sarah,01/03/2026 07:41,Aisle 1,33,0
+606,Sarah,01/03/2026 05:36,Produce,26,0
+607,Elena,01/03/2026 02:21,Aisle 2,9,0
+608,John,01/03/2026 03:01,Aisle 1,32,0
+609,John,01/03/2026 00:03,Aisle 2,50,0
+610,Elena,01/03/2026 01:22,Produce,3,0
+611,Fransisqo,01/03/2026 05:40,Produce,43,0
+612,Limbani,01/03/2026 00:58,Chiller,7,0
+613,Limbani,01/03/2026 04:31,Aisle 2,13,0
+614,John,01/03/2026 01:55,Aisle 1,17,0
+615,John,01/03/2026 02:24,Produce,6,0
+616,John,01/03/2026 04:04,Produce,36,0
+617,Limbani,01/03/2026 04:05,Chiller,42,0
+618,Elena,01/03/2026 07:04,Produce,10,0
+619,Elena,01/03/2026 07:18,Aisle 2,38,0
+620,Elena,01/03/2026 07:50,Aisle 2,41,0
+621,Sarah,01/03/2026 00:09,Aisle 2,21,0
+622,Sarah,01/03/2026 07:59,Chiller,47,0
+623,Elena,01/03/2026 04:58,Produce,43,0
+624,Fransisqo,01/03/2026 05:38,Aisle 2,21,0
+625,John,01/03/2026 03:23,Produce,39,0
+626,Fransisqo,01/03/2026 00:43,Produce,9,0
+627,Sarah,01/03/2026 06:54,Aisle 1,16,0
+628,Elena,01/03/2026 02:41,Aisle 2,17,0
+629,Limbani,01/03/2026 05:09,Produce,38,0
+630,Sarah,01/03/2026 07:55,Aisle 2,50,0
+631,Limbani,01/03/2026 05:42,Chiller,42,0
+632,Limbani,01/03/2026 04:35,Aisle 1,41,0
+633,John,01/03/2026 06:11,Produce,20,0
+634,Fransisqo,01/03/2026 03:30,Aisle 2,28,0
+635,Sarah,01/03/2026 05:19,Aisle 2,39,0
+636,John,01/03/2026 02:15,Aisle 1,48,0
+637,Sarah,01/03/2026 01:56,Produce,4,0
+638,Elena,01/03/2026 08:20,Aisle 2,33,0
+639,Elena,01/03/2026 05:25,Produce,5,1
+640,John,01/03/2026 06:23,Produce,1,0
+641,Fransisqo,01/03/2026 02:55,Aisle 2,31,0
+642,Sarah,01/03/2026 04:58,Aisle 1,40,1
+643,John,01/03/2026 06:41,Aisle 1,23,0
+644,Fransisqo,01/03/2026 00:47,Aisle 1,29,0
+645,Sarah,01/03/2026 05:35,Aisle 1,26,0
+646,Fransisqo,01/03/2026 02:55,Aisle 1,47,0
+647,Sarah,01/03/2026 03:14,Chiller,50,0
+648,Limbani,01/03/2026 07:36,Produce,21,0
+649,Elena,01/03/2026 01:48,Aisle 1,17,0
+650,John,01/03/2026 00:21,Aisle 2,11,0
+651,Elena,01/03/2026 04:47,Aisle 2,18,0
+652,John,01/03/2026 06:27,Aisle 1,3,0
+653,John,01/03/2026 08:04,Aisle 1,19,0
+654,Elena,01/03/2026 03:54,Aisle 2,25,0
+655,Fransisqo,01/03/2026 00:36,Aisle 2,44,0
+656,Elena,01/03/2026 00:50,Chiller,20,0
+657,John,01/03/2026 06:29,Chiller,1,0
+658,Fransisqo,01/03/2026 00:13,Aisle 1,25,0
+659,Elena,01/03/2026 00:22,Aisle 2,17,0
+660,Sarah,01/03/2026 05:40,Produce,9,0
+661,Fransisqo,01/03/2026 00:49,Aisle 2,32,0
+662,Limbani,01/03/2026 00:52,Aisle 1,30,0
+663,John,01/03/2026 01:04,Aisle 1,27,0
+664,John,01/03/2026 02:55,Produce,3,0
+665,John,01/03/2026 02:41,Produce,42,0
+666,Fransisqo,01/03/2026 06:15,Aisle 1,48,0
+667,Elena,01/03/2026 05:06,Produce,15,0
+668,John,01/03/2026 03:49,Produce,50,0
+669,Limbani,01/03/2026 01:32,Aisle 2,4,0
+670,John,01/03/2026 00:31,Chiller,16,0
+671,Sarah,01/03/2026 02:14,Produce,27,0
+672,Elena,01/03/2026 02:08,Aisle 2,43,0
+673,Elena,01/03/2026 06:02,Aisle 2,10,0
+674,Limbani,01/03/2026 02:06,Produce,45,0
+675,Elena,01/03/2026 03:46,Aisle 2,8,0
+676,Sarah,01/03/2026 08:17,Aisle 2,34,0
+677,Sarah,01/03/2026 06:04,Aisle 1,6,0
+678,Sarah,01/03/2026 01:51,Aisle 1,27,0
+679,Elena,01/03/2026 07:04,Chiller,23,0
+680,John,01/03/2026 08:05,Chiller,15,0
+681,John,01/03/2026 00:21,Chiller,13,0
+682,Sarah,01/03/2026 02:13,Aisle 1,8,0
+683,Elena,01/03/2026 04:04,Produce,25,0
+684,John,01/03/2026 03:48,Chiller,25,0
+685,Sarah,01/03/2026 07:30,Produce,40,0
+686,John,01/03/2026 02:26,Produce,24,0
+687,Fransisqo,01/03/2026 06:46,Chiller,27,0
+688,Limbani,01/03/2026 00:43,Chiller,48,0
+689,Sarah,01/03/2026 05:04,Aisle 2,3,0
+690,Sarah,01/03/2026 04:15,Aisle 2,17,0
+691,John,01/03/2026 04:53,Aisle 2,50,0
+692,John,01/03/2026 00:31,Produce,33,0
+693,Limbani,01/03/2026 00:53,Aisle 2,40,0
+694,Sarah,01/03/2026 02:05,Produce,40,0
+695,Elena,01/03/2026 05:34,Chiller,7,0
+696,John,01/03/2026 05:37,Produce,38,0
+697,Limbani,01/03/2026 04:38,Aisle 1,9,0
+698,Limbani,01/03/2026 07:05,Aisle 1,12,0
+699,Sarah,01/03/2026 05:23,Aisle 2,4,0
+700,Elena,01/03/2026 02:14,Aisle 1,4,0
+701,Sarah,01/03/2026 00:36,Produce,6,0
+702,John,01/03/2026 07:14,Aisle 1,25,0
+703,Elena,01/03/2026 07:35,Produce,27,0
+704,Limbani,01/03/2026 01:45,Aisle 2,6,0
+705,Fransisqo,01/03/2026 01:37,Aisle 2,2,0
+706,Elena,01/03/2026 02:45,Aisle 1,2,0
+707,Sarah,01/03/2026 02:51,Aisle 1,37,0
+708,Sarah,01/03/2026 00:36,Aisle 2,26,0
+709,Elena,01/03/2026 07:16,Aisle 2,40,0
+710,Elena,01/03/2026 02:15,Aisle 2,48,0
+711,Elena,01/03/2026 00:39,Aisle 1,33,0
+712,Fransisqo,01/03/2026 07:19,Produce,45,0
+713,John,01/03/2026 04:00,Aisle 2,28,0
+714,Elena,01/03/2026 07:57,Aisle 1,22,0
+715,Sarah,01/03/2026 04:42,Produce,11,0
+716,Sarah,01/03/2026 00:11,Aisle 1,40,0
+717,Fransisqo,01/03/2026 03:15,Chiller,26,0
+718,Sarah,01/03/2026 06:25,Produce,46,0
+719,Fransisqo,01/03/2026 07:27,Aisle 1,50,0
+720,Limbani,01/03/2026 03:00,Aisle 2,29,0
+721,Sarah,01/03/2026 02:39,Aisle 2,40,0
+722,Sarah,01/03/2026 03:44,Aisle 1,9,0
+723,Fransisqo,01/03/2026 04:00,Aisle 2,6,0
+724,Elena,01/03/2026 03:29,Aisle 1,47,0
+725,Sarah,01/03/2026 08:19,Chiller,35,0
+726,Limbani,01/03/2026 06:41,Aisle 1,40,0
+727,Elena,01/03/2026 07:46,Aisle 2,31,0
+728,Elena,01/03/2026 04:35,Aisle 2,22,0
+729,Fransisqo,01/03/2026 00:24,Produce,41,0
+730,Fransisqo,01/03/2026 06:04,Chiller,44,0
+731,John,01/03/2026 07:32,Chiller,18,0
+732,Elena,01/03/2026 00:15,Aisle 2,45,0
+733,John,01/03/2026 02:49,Aisle 2,14,0
+734,John,01/03/2026 00:22,Produce,35,0
+735,Fransisqo,01/03/2026 02:23,Aisle 1,20,0
+736,Fransisqo,01/03/2026 07:41,Produce,40,0
+737,John,01/03/2026 08:05,Aisle 1,17,0
+738,John,01/03/2026 08:10,Aisle 2,26,0
+739,Fransisqo,01/03/2026 02:16,Chiller,8,0
+740,Fransisqo,01/03/2026 08:17,Aisle 1,24,0
+741,Elena,01/03/2026 05:49,Aisle 1,1,0
+742,Sarah,01/03/2026 07:36,Produce,39,0
+743,Elena,01/03/2026 03:55,Produce,11,0
+744,John,01/03/2026 00:06,Produce,5,0
+745,Elena,01/03/2026 02:11,Produce,6,0
+746,Fransisqo,01/03/2026 00:07,Aisle 2,26,0
+747,Elena,01/03/2026 06:32,Produce,32,0
+748,Sarah,01/03/2026 04:53,Aisle 2,27,0
+749,Fransisqo,01/03/2026 02:18,Aisle 2,19,0
+750,Fransisqo,01/03/2026 01:03,Aisle 1,13,0
+751,Fransisqo,01/03/2026 07:29,Chiller,5,0
+752,Sarah,01/03/2026 01:09,Chiller,39,0
+753,Fransisqo,01/03/2026 07:33,Produce,1,0
+754,John,01/03/2026 05:56,Produce,34,0
+755,John,01/03/2026 04:07,Aisle 2,44,0
+756,Fransisqo,01/03/2026 05:37,Aisle 2,1,0
+757,Fransisqo,01/03/2026 05:22,Chiller,14,0
+758,Fransisqo,01/03/2026 04:51,Aisle 1,28,0
+759,Limbani,01/03/2026 01:24,Aisle 2,9,0
+760,Limbani,01/03/2026 05:06,Aisle 1,43,0
+761,John,01/03/2026 00:37,Chiller,10,0
+762,Elena,01/03/2026 05:59,Aisle 1,48,0
+763,Fransisqo,01/03/2026 02:08,Aisle 2,7,0
+764,John,01/03/2026 07:12,Aisle 1,49,0
+765,Limbani,01/03/2026 06:42,Chiller,10,0
+766,Sarah,01/03/2026 01:09,Produce,24,0
+767,Limbani,01/03/2026 05:10,Aisle 2,14,0
+768,Limbani,01/03/2026 03:14,Aisle 1,37,0
+769,Elena,01/03/2026 07:02,Aisle 1,39,0
+770,Fransisqo,01/03/2026 07:34,Produce,6,0
+771,Limbani,01/03/2026 05:59,Aisle 2,41,0
+772,Fransisqo,01/03/2026 07:09,Chiller,3,0
+773,Sarah,01/03/2026 04:06,Chiller,9,0
+774,Elena,01/03/2026 04:28,Produce,30,0
+775,Limbani,01/03/2026 01:19,Chiller,49,0
+776,John,01/03/2026 05:31,Produce,28,0
+777,Sarah,01/03/2026 03:47,Produce,40,0
+778,Elena,01/03/2026 03:17,Aisle 1,40,0
+779,John,01/03/2026 05:15,Chiller,4,0
+780,Sarah,01/03/2026 00:02,Produce,44,0
+781,Fransisqo,01/03/2026 04:24,Aisle 1,33,0
+782,Limbani,01/03/2026 06:07,Chiller,19,0
+783,Limbani,01/03/2026 02:41,Aisle 2,21,0
+784,Limbani,01/03/2026 07:19,Chiller,36,0
+785,John,01/03/2026 05:44,Chiller,7,0
+786,Fransisqo,01/03/2026 01:07,Aisle 1,37,0
+787,Sarah,01/03/2026 04:00,Aisle 2,36,0
+788,Fransisqo,01/03/2026 07:20,Chiller,10,0
+789,Fransisqo,01/03/2026 06:26,Chiller,4,0
+790,Fransisqo,01/03/2026 04:52,Aisle 1,45,0
+791,Fransisqo,01/03/2026 01:27,Aisle 2,37,0
+792,Limbani,01/03/2026 02:55,Chiller,29,0
+793,Sarah,01/03/2026 02:27,Produce,31,0
+794,Sarah,01/03/2026 01:40,Chiller,2,0
+795,Sarah,01/03/2026 06:01,Aisle 1,24,0
+796,Limbani,01/03/2026 04:21,Chiller,17,0
+797,Fransisqo,01/03/2026 06:40,Produce,31,0
+798,Elena,01/03/2026 03:38,Chiller,11,0
+799,Fransisqo,01/03/2026 06:17,Chiller,17,0
+800,Limbani,01/03/2026 03:49,Produce,11,0
+801,Limbani,01/03/2026 06:12,Produce,9,0
+802,Limbani,01/03/2026 03:13,Aisle 2,5,0
+803,John,01/03/2026 05:45,Aisle 1,30,0
+804,John,01/03/2026 07:35,Produce,35,0
+805,Sarah,01/03/2026 06:59,Aisle 2,35,0
+806,John,01/03/2026 05:16,Chiller,14,0
+807,Sarah,01/03/2026 00:43,Produce,9,1
+808,Limbani,01/03/2026 04:55,Aisle 1,36,0
+809,John,01/03/2026 00:19,Aisle 2,9,0
+810,Limbani,01/03/2026 06:53,Aisle 2,12,0
+811,Limbani,01/03/2026 05:05,Aisle 1,13,0
+812,Limbani,01/03/2026 08:16,Produce,6,0
+813,Fransisqo,01/03/2026 03:43,Chiller,37,0
+814,Sarah,01/03/2026 06:47,Aisle 1,36,1
+815,John,01/03/2026 03:22,Produce,11,0
+816,Sarah,01/03/2026 01:11,Chiller,48,0
+817,Elena,01/03/2026 00:30,Aisle 1,49,0
+818,John,01/03/2026 04:55,Aisle 1,46,0
+819,Limbani,01/03/2026 00:12,Produce,11,0
+820,Fransisqo,01/03/2026 08:08,Aisle 2,20,0
+821,John,01/03/2026 08:19,Produce,40,0
+822,Elena,01/03/2026 06:40,Aisle 2,45,0
+823,Limbani,01/03/2026 01:17,Produce,20,0
+824,John,01/03/2026 07:45,Chiller,2,0
+825,John,01/03/2026 03:44,Aisle 1,17,0
+826,Fransisqo,01/03/2026 02:11,Chiller,41,0
+827,Elena,01/03/2026 05:04,Aisle 1,41,0
+828,Sarah,01/03/2026 00:00,Produce,28,0
+829,John,01/03/2026 05:02,Chiller,4,0
+830,Fransisqo,01/03/2026 01:15,Chiller,6,0
+831,Limbani,01/03/2026 06:25,Produce,9,0
+832,John,01/03/2026 05:47,Aisle 1,27,0
+833,John,01/03/2026 00:08,Aisle 2,11,0
+834,Fransisqo,01/03/2026 05:08,Aisle 1,28,0
+835,Sarah,01/03/2026 01:27,Produce,16,0
+836,John,01/03/2026 00:03,Aisle 1,44,0
+837,Sarah,01/03/2026 00:46,Produce,27,0
+838,Sarah,01/03/2026 00:47,Produce,14,0
+839,Sarah,01/03/2026 01:17,Produce,50,0
+840,Sarah,01/03/2026 03:59,Produce,13,0
+841,Fransisqo,01/03/2026 07:45,Chiller,8,0
+842,Fransisqo,01/03/2026 00:59,Produce,9,0
+843,John,01/03/2026 05:01,Aisle 2,8,0
+844,Elena,01/03/2026 07:50,Produce,7,0
+845,John,01/03/2026 02:56,Aisle 2,43,0
+846,Limbani,01/03/2026 05:25,Aisle 2,43,0
+847,John,01/03/2026 08:14,Chiller,31,0
+848,John,01/03/2026 06:20,Chiller,45,0
+849,Fransisqo,01/03/2026 00:15,Chiller,1,0
+850,Sarah,01/03/2026 00:14,Chiller,48,0
+851,Sarah,01/03/2026 02:43,Chiller,22,0
+852,Fransisqo,01/03/2026 04:28,Chiller,28,0
+853,Fransisqo,01/03/2026 02:20,Aisle 2,22,0
+854,Sarah,01/03/2026 02:20,Chiller,40,0
+855,Sarah,01/03/2026 00:00,Produce,46,0
+856,Fransisqo,01/03/2026 07:30,Aisle 2,50,0
+857,Limbani,01/03/2026 03:21,Produce,5,0
+858,Sarah,01/03/2026 06:35,Aisle 2,20,0
+859,Elena,01/03/2026 07:32,Aisle 1,21,0
+860,Limbani,01/03/2026 07:14,Aisle 2,38,0
+861,John,01/03/2026 07:34,Aisle 2,14,0
+862,Fransisqo,01/03/2026 04:43,Chiller,15,0
+863,Limbani,01/03/2026 07:18,Chiller,30,0
+864,John,01/03/2026 03:28,Chiller,44,0
+865,John,01/03/2026 03:05,Chiller,19,0
+866,Sarah,01/03/2026 06:00,Chiller,43,0
+867,Limbani,01/03/2026 07:06,Produce,20,0
+868,Elena,01/03/2026 05:25,Chiller,10,0
+869,Fransisqo,01/03/2026 05:43,Aisle 2,11,0
+870,Elena,01/03/2026 04:23,Aisle 1,1,0
+871,John,01/03/2026 06:08,Aisle 2,44,0
+872,Fransisqo,01/03/2026 00:08,Chiller,8,0
+873,Limbani,01/03/2026 01:20,Chiller,39,0
+874,Sarah,01/03/2026 07:46,Aisle 1,44,0
+875,Sarah,01/03/2026 02:57,Aisle 1,23,0
+876,Sarah,01/03/2026 08:07,Aisle 2,40,0
+877,Sarah,01/03/2026 00:57,Aisle 1,45,0
+878,John,01/03/2026 06:19,Chiller,35,0
+879,Elena,01/03/2026 02:43,Produce,16,0
+880,John,01/03/2026 01:48,Chiller,30,0
+881,Elena,01/03/2026 06:02,Produce,16,0
+882,Limbani,01/03/2026 04:09,Chiller,9,0
+883,Sarah,01/03/2026 06:34,Aisle 2,43,0
+884,John,01/03/2026 07:00,Chiller,17,1
+885,John,01/03/2026 01:45,Aisle 1,38,0
+886,Fransisqo,01/03/2026 00:26,Chiller,50,0
+887,Limbani,01/03/2026 05:40,Aisle 2,36,0
+888,Limbani,01/03/2026 06:59,Aisle 2,8,0
+889,Fransisqo,01/03/2026 05:46,Chiller,47,0
+890,Sarah,01/03/2026 03:42,Chiller,10,0
+891,Fransisqo,01/03/2026 05:57,Aisle 2,6,0
+892,Sarah,01/03/2026 06:07,Aisle 1,34,0
+893,Elena,01/03/2026 07:17,Produce,15,0
+894,Sarah,01/03/2026 02:58,Aisle 1,38,0
+895,John,01/03/2026 01:14,Aisle 1,13,0
+896,Sarah,01/03/2026 05:09,Aisle 2,4,0
+897,Fransisqo,01/03/2026 02:21,Aisle 1,4,0
+898,John,01/03/2026 03:37,Aisle 1,9,0
+899,Elena,01/03/2026 03:59,Aisle 1,47,0
+900,Sarah,01/03/2026 07:23,Produce,43,0
+901,Sarah,01/03/2026 05:46,Chiller,36,0
+902,Fransisqo,01/03/2026 05:45,Aisle 1,47,0
+903,Limbani,01/03/2026 00:05,Produce,10,0
+904,Limbani,01/03/2026 00:41,Produce,36,0
+905,Elena,01/03/2026 03:31,Aisle 1,5,0
+906,Limbani,01/03/2026 04:00,Chiller,34,0
+907,Fransisqo,01/03/2026 02:13,Chiller,32,0
+908,Sarah,01/03/2026 07:14,Aisle 2,44,0
+909,Sarah,01/03/2026 04:41,Chiller,29,0
+910,Limbani,01/03/2026 03:59,Aisle 1,47,0
+911,John,01/03/2026 01:27,Produce,39,0
+912,Fransisqo,01/03/2026 02:02,Produce,29,0
+913,Sarah,01/03/2026 03:13,Aisle 2,9,0
+914,Fransisqo,01/03/2026 01:12,Aisle 1,19,0
+915,Elena,01/03/2026 08:05,Aisle 2,20,0
+916,Fransisqo,01/03/2026 00:39,Aisle 1,42,0
+917,Sarah,01/03/2026 05:52,Aisle 2,38,0
+918,John,01/03/2026 04:59,Chiller,25,0
+919,John,01/03/2026 02:49,Chiller,20,0
+920,Sarah,01/03/2026 03:36,Produce,34,0
+921,Limbani,01/03/2026 07:33,Aisle 2,48,0
+922,John,01/03/2026 00:43,Aisle 1,39,0
+923,Elena,01/03/2026 05:24,Produce,13,0
+924,Elena,01/03/2026 06:45,Chiller,13,0
+925,Limbani,01/03/2026 06:02,Produce,26,0
+926,Fransisqo,01/03/2026 00:45,Produce,10,0
+927,Limbani,01/03/2026 02:13,Chiller,13,0
+928,Limbani,01/03/2026 03:13,Aisle 1,47,0
+929,Elena,01/03/2026 06:18,Aisle 1,36,0
+930,Limbani,01/03/2026 05:03,Chiller,44,0
+931,Sarah,01/03/2026 06:51,Chiller,9,0
+932,Fransisqo,01/03/2026 01:36,Chiller,43,0
+933,Elena,01/03/2026 05:10,Chiller,7,0
+934,John,01/03/2026 03:52,Aisle 1,44,0
+935,John,01/03/2026 05:56,Produce,1,0
+936,John,01/03/2026 06:48,Produce,49,0
+937,Elena,01/03/2026 06:09,Aisle 2,18,0
+938,Sarah,01/03/2026 00:21,Aisle 1,42,0
+939,Elena,01/03/2026 07:11,Aisle 1,17,0
+940,John,01/03/2026 06:14,Chiller,43,0
+941,Sarah,01/03/2026 03:19,Aisle 1,44,0
+942,Limbani,01/03/2026 06:53,Chiller,34,0
+943,John,01/03/2026 07:48,Aisle 1,48,0
+944,Limbani,01/03/2026 06:04,Aisle 1,12,0
+945,Fransisqo,01/03/2026 00:41,Chiller,22,0
+946,John,01/03/2026 04:15,Aisle 1,40,0
+947,Sarah,01/03/2026 07:15,Aisle 2,18,0
+948,John,01/03/2026 01:46,Aisle 2,22,0
+949,Fransisqo,01/03/2026 07:28,Chiller,22,0
+950,Elena,01/03/2026 06:35,Produce,2,0
+951,Limbani,01/03/2026 03:54,Chiller,34,0
+952,Limbani,01/03/2026 06:31,Chiller,39,0
+953,Elena,01/03/2026 02:22,Produce,25,0
+954,Fransisqo,01/03/2026 01:23,Aisle 2,44,0
+955,Limbani,01/03/2026 02:20,Aisle 2,45,0
+956,Elena,01/03/2026 01:44,Aisle 1,32,0
+957,John,01/03/2026 02:11,Produce,46,0
+958,Sarah,01/03/2026 07:53,Chiller,34,0
+959,John,01/03/2026 05:32,Aisle 1,19,0
+960,Fransisqo,01/03/2026 00:16,Chiller,33,0
+961,Fransisqo,01/03/2026 00:20,Aisle 2,23,0
+962,Fransisqo,01/03/2026 00:37,Aisle 2,4,0
+963,Elena,01/03/2026 02:04,Aisle 2,41,0
+964,Elena,01/03/2026 03:35,Produce,22,0
+965,Fransisqo,01/03/2026 01:54,Aisle 2,24,0
+966,Elena,01/03/2026 07:37,Produce,9,0
+967,Elena,01/03/2026 03:57,Aisle 1,31,0
+968,Limbani,01/03/2026 05:02,Aisle 1,18,0
+969,Fransisqo,01/03/2026 05:29,Aisle 1,6,0
+970,John,01/03/2026 04:14,Aisle 1,37,0
+971,John,01/03/2026 07:03,Aisle 2,50,0
+972,John,01/03/2026 04:42,Produce,34,0
+973,Sarah,01/03/2026 05:41,Aisle 2,3,0
+974,Elena,01/03/2026 04:12,Produce,36,0
+975,John,01/03/2026 05:53,Aisle 2,39,0
+976,Elena,01/03/2026 00:40,Chiller,1,0
+977,John,01/03/2026 02:43,Produce,15,0
+978,Limbani,01/03/2026 06:42,Aisle 2,17,0
+979,Elena,01/03/2026 06:05,Produce,30,0
+980,Limbani,01/03/2026 00:09,Aisle 1,27,0
+981,Elena,01/03/2026 00:19,Produce,24,0
+982,Fransisqo,01/03/2026 04:55,Aisle 2,3,0
+983,Fransisqo,01/03/2026 00:16,Aisle 1,25,0
+984,Fransisqo,01/03/2026 00:53,Chiller,45,0
+985,Elena,01/03/2026 04:12,Aisle 1,26,0
+986,Sarah,01/03/2026 02:30,Aisle 2,16,0
+987,John,01/03/2026 08:07,Aisle 2,42,0
+988,Limbani,01/03/2026 00:58,Aisle 2,31,0
+989,John,01/03/2026 04:42,Aisle 1,40,1
+990,Fransisqo,01/03/2026 08:16,Aisle 2,16,0
+991,Sarah,01/03/2026 06:14,Chiller,8,0
+992,Sarah,01/03/2026 06:46,Aisle 2,16,0
+993,Elena,01/03/2026 08:19,Aisle 2,38,0
+994,Limbani,01/03/2026 00:11,Chiller,13,0
+995,Sarah,01/03/2026 02:30,Aisle 1,15,0
+996,Fransisqo,01/03/2026 06:54,Produce,3,0
+997,Fransisqo,01/03/2026 02:03,Chiller,42,0
+998,Limbani,01/03/2026 00:13,Aisle 1,17,0
+999,Sarah,01/03/2026 02:23,Produce,48,0
+1000,Elena,01/03/2026 03:26,Aisle 1,44,0
+1001,Sarah,01/03/2026 05:30,Chiller,48,1
+1002,Fransisqo,01/03/2026 04:17,Produce,32,0
+1003,Fransisqo,01/03/2026 02:03,Aisle 1,41,0
+1004,John,01/03/2026 07:32,Aisle 2,33,0
+1005,Fransisqo,01/03/2026 07:51,Produce,21,0
+1006,Sarah,01/03/2026 03:28,Chiller,3,0
+1007,Fransisqo,01/03/2026 01:33,Produce,17,0
+1008,Limbani,01/03/2026 03:36,Aisle 1,6,0
+1009,Limbani,01/03/2026 01:05,Chiller,5,0
+1010,Sarah,01/03/2026 06:25,Chiller,39,0
+1011,John,01/03/2026 06:05,Produce,3,0
+1012,John,01/03/2026 04:14,Aisle 1,33,0
+1013,Fransisqo,01/03/2026 04:00,Chiller,43,0
+1014,Fransisqo,01/03/2026 05:02,Aisle 1,48,0
+1015,Sarah,01/03/2026 02:02,Aisle 1,4,0
+1016,Limbani,01/03/2026 00:09,Chiller,3,0
+1017,John,01/03/2026 04:47,Aisle 2,32,0
+1018,Sarah,01/03/2026 06:05,Chiller,48,0
+1019,Limbani,01/03/2026 03:54,Aisle 1,18,0
+1020,John,01/03/2026 07:44,Chiller,30,0
+1021,Limbani,01/03/2026 06:05,Aisle 2,17,0
+1022,Limbani,01/03/2026 03:12,Aisle 2,3,0
+1023,Elena,01/03/2026 07:38,Aisle 2,28,0
+1024,John,01/03/2026 04:56,Aisle 2,21,0
+1025,Fransisqo,01/03/2026 03:23,Aisle 1,45,0
+1026,Limbani,01/03/2026 02:50,Chiller,48,0
+1027,Limbani,01/03/2026 07:31,Aisle 2,6,0
+1028,John,01/03/2026 01:45,Aisle 2,27,0
+1029,Elena,01/03/2026 06:12,Aisle 1,48,0
+1030,John,01/03/2026 05:38,Aisle 1,26,0
+1031,John,01/03/2026 06:14,Aisle 2,4,0
+1032,Sarah,01/03/2026 04:05,Aisle 2,18,0
+1033,Limbani,01/03/2026 05:38,Aisle 2,39,0
+1034,John,01/03/2026 05:46,Aisle 2,18,0
+1035,John,01/03/2026 04:33,Aisle 1,13,0
+1036,Limbani,01/03/2026 01:14,Aisle 2,20,0
+1037,Elena,01/03/2026 03:12,Aisle 1,47,0
+1038,Sarah,01/03/2026 01:41,Aisle 2,15,0
+1039,Fransisqo,01/03/2026 07:34,Produce,26,0
+1040,Limbani,01/03/2026 02:51,Chiller,20,0
+1041,Fransisqo,01/03/2026 03:05,Chiller,23,0
+1042,Sarah,01/03/2026 05:41,Aisle 1,43,0
+1043,Elena,01/03/2026 02:05,Aisle 2,27,0
+1044,Limbani,01/03/2026 01:39,Produce,39,0
+1045,Sarah,01/03/2026 07:53,Aisle 2,16,0
+1046,John,01/03/2026 03:29,Produce,8,0
+1047,Fransisqo,01/03/2026 05:28,Aisle 2,22,0
+1048,John,01/03/2026 05:59,Produce,18,0
+1049,Sarah,01/03/2026 00:55,Aisle 2,6,0
+1050,Fransisqo,01/03/2026 05:27,Aisle 1,28,0
+1051,Sarah,01/03/2026 00:53,Chiller,14,0
+1052,Sarah,01/03/2026 04:49,Produce,10,0
+1053,John,01/03/2026 05:24,Aisle 2,21,0
+1054,John,01/03/2026 04:18,Produce,6,0
+1055,Limbani,01/03/2026 04:52,Chiller,10,0
+1056,Fransisqo,01/03/2026 02:08,Produce,9,0
+1057,John,01/03/2026 03:16,Chiller,12,0
+1058,Elena,01/03/2026 03:30,Produce,45,0
+1059,Fransisqo,01/03/2026 07:14,Chiller,41,0
+1060,Fransisqo,01/03/2026 06:01,Chiller,17,0
+1061,Sarah,01/03/2026 02:03,Aisle 2,34,0
+1062,Sarah,01/03/2026 06:47,Aisle 2,14,0
+1063,Fransisqo,01/03/2026 01:44,Produce,36,0
+1064,Elena,01/03/2026 06:00,Chiller,19,0
+1065,Elena,01/03/2026 02:47,Chiller,8,0
+1066,Fransisqo,01/03/2026 00:05,Aisle 2,17,0
+1067,John,01/03/2026 06:52,Aisle 1,40,0
+1068,Elena,01/03/2026 05:59,Aisle 1,22,0
+1069,Fransisqo,01/03/2026 04:58,Aisle 2,9,0
+1070,Limbani,01/03/2026 05:41,Aisle 2,8,0
+1071,Sarah,01/03/2026 07:14,Produce,27,0
+1072,Elena,01/03/2026 00:45,Produce,16,0
+1073,Limbani,01/03/2026 00:23,Produce,29,0
+1074,Limbani,01/03/2026 04:21,Aisle 1,33,0
+1075,Limbani,01/03/2026 06:30,Chiller,34,0
+1076,Limbani,01/03/2026 03:04,Aisle 2,14,0
+1077,Limbani,01/03/2026 00:23,Chiller,30,0
+1078,Fransisqo,01/03/2026 05:23,Aisle 1,13,0
+1079,Limbani,01/03/2026 00:41,Aisle 1,43,0
+1080,Sarah,01/03/2026 03:51,Produce,11,0
+1081,Fransisqo,01/03/2026 03:40,Aisle 2,41,0
+1082,Sarah,01/03/2026 00:19,Aisle 1,37,0
+1083,Limbani,01/03/2026 04:22,Chiller,17,0
+1084,Limbani,01/03/2026 07:40,Aisle 2,4,0
+1085,John,01/03/2026 06:43,Aisle 1,24,0
+1086,Limbani,01/03/2026 00:14,Aisle 1,34,0
+1087,Elena,01/03/2026 08:10,Aisle 1,49,0
+1088,Sarah,01/03/2026 07:31,Aisle 2,41,0
+1089,Limbani,01/03/2026 03:21,Produce,7,0
+1090,John,01/03/2026 00:07,Aisle 1,21,0
+1091,Fransisqo,01/03/2026 07:18,Aisle 1,22,0
+1092,Elena,01/03/2026 02:47,Aisle 1,48,0
+1093,Elena,01/03/2026 07:57,Aisle 1,16,0
+1094,Limbani,01/03/2026 04:45,Chiller,5,0
+1095,Fransisqo,01/03/2026 00:08,Aisle 1,1,0
+1096,Fransisqo,01/03/2026 02:39,Produce,2,0
+1097,John,01/03/2026 06:33,Aisle 2,48,0
+1098,John,01/03/2026 00:05,Aisle 1,35,0
+1099,John,01/03/2026 07:15,Chiller,38,0
